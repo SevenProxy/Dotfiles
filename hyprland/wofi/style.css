@@ -1,0 +1,110 @@
+/*
+ * Gruvbox theme for wofi
+ * based on DerAnsari/hyprland-dots
+*/
+
+/** ********** Colors ********** **/
+@define-color background    #2C2A24;
+@define-color background2   #3A372F;
+@define-color foreground    #DDD5C4;
+@define-color borders       #A0907A;
+@define-color accent        #D08B57;
+@define-color accent2       #BFAA80;
+@define-color blue          #7699A3;
+@define-color purple        #8D7AAE;
+@define-color green         #78997A;
+@define-color urgent        #B05A5A;
+
+/** ********** Fonts ********** **/
+* {
+    font-family: "JetBrains Mono", "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 13px;
+}
+
+/* Window */
+window {
+    margin: 0px;
+    padding: 0px;
+    border-radius: 0px;
+    background-color: @background;
+    border: 2px solid @accent;
+}
+
+/* Outer Box */
+#outer-box {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    background-color: @background;
+    border-radius: 0px;
+}
+
+/* Inner Box */
+#inner-box {
+    margin: 5px;
+    padding: 5px;
+    border: none;
+    border-radius: 0px;
+    background-color: @background;
+}
+
+/* Scroll */
+#scroll {
+    margin: 0px;
+    padding: 0px;
+    border: none;
+}
+
+/* Input */
+#input {
+    margin: 10px 15px 10px 15px;
+    padding: 8px 12px;
+    color: @accent;
+    background-color: @background;
+    border: 2px solid @accent;
+    border-radius: 0px;
+    /* selection-color removed (GTK3 invalid) */
+}
+
+#input:focus {
+    border: 2px solid @accent2;
+    color: @foreground;
+}
+
+/* Icons */
+#img {
+    padding-right: 8px;
+    background: none;
+}
+
+/* Text */
+#text {
+    margin: 5px;
+    padding: 4px 8px;
+    border: none;
+    color: @foreground;
+}
+
+/* Selected Entry */
+#entry:selected {
+    background-color: @background2;
+    border: 1px solid @accent2;
+    border-radius: 0px;
+}
+
+#entry:selected #text {
+    color: @accent2;
+}
+
+#entry:selected image {
+    margin-left: 10px;
+}
+
+image {
+    margin-left: 10px;
+}
+
+/* remove right-side images */
+#input > image.right {
+    -gtk-icon-transform: scaleX(0);
+}

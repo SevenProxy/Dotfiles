@@ -1,0 +1,24 @@
+# Sensitive / runtime files (do not commit)
+*.key
+*.pem
+*.p12
+*.db
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+logins.json
+cookies.*
+key4.db
+cert9.db
+sessionstore*
+prefs.js
+prefs-*.js
+
+# Backups
+*.bak
+*.backup
+
+# Common cache/runtime dirs
+cache2/
+storage/
+startupCache/
