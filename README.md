@@ -1,24 +1,24 @@
 # Dotfiles
 
-Minhas configurações pessoais (Wayland/Linux).
+My personal Wayland/Linux configuration files.
 
-## Estrutura
+## Structure
 
-Cada perfil de DE/WM fica em uma pasta própria, com os apps relacionados dentro:
+Each WM/DE profile has its own folder, with its related app configs inside:
 
-- `sway_config/` - Perfil Sway
+- `sway_config/` - Sway profile
   - `sway/`, `waybar/`, `wofi/`, `foot/`, `kitty/`, `fuzzel/`, `swayr/`, `swappy/`
-- `sway_config_dark/` - Perfil Sway (dark)
+- `sway_config_dark/` - Sway dark profile
   - `sway/`, `waybar/`, `wofi/`, `foot/`, `kitty/`, `fuzzel/`, `swayr/`, `swappy/`
-- `hyprland_config/` - Perfil Hyprland
+- `hyprland_config/` - Hyprland profile
   - `hypr/`, `waybar/`, `wofi/`, `swaync/`, `kitty/`, `foot/`, `fuzzel/`
 
-Configs gerais (independentes do WM):
+Shared configs (WM-independent):
 
 - `fish/` - Shell
 - `nvim/` - Editor
-- `neofetch/` - Fetch
-- `vesktop/themes/` - Temas do Vesktop (somente temas)
-- `wallpapers/` - Papéis de parede
+- `neofetch/` - Fetch tool
+- `vesktop/themes/` - Vesktop themes (themes only)
+- `wallpapers/` - Wallpapers
 
-> Perfis separados para manter várias personalizações sem misturar.
+> Profiles are kept separate to avoid mixing different setups.
