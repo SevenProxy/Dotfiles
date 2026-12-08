@@ -4,16 +4,21 @@ Minhas configurações pessoais (Wayland/Linux).
 
 ## Estrutura
 
-- `sway/` - Configuração do Sway
-- `sway-dark/` - Variação escura do Sway
-- `waybar/` - Waybar (tema principal)
-- `waybar-dark/` - Waybar (tema escuro)
-- `hyprland/` - Perfil do Hyprland (config + apps usados junto)
+Cada perfil de DE/WM fica em uma pasta própria, com os apps relacionados dentro:
+
+- `sway_config/` - Perfil Sway
+  - `sway/`, `waybar/`, `wofi/`, `foot/`, `kitty/`, `fuzzel/`, `swayr/`, `swappy/`
+- `sway_config_dark/` - Perfil Sway (dark)
+  - `sway/`, `waybar/`, `wofi/`, `foot/`, `kitty/`, `fuzzel/`, `swayr/`, `swappy/`
+- `hyprland_config/` - Perfil Hyprland
   - `hypr/`, `waybar/`, `wofi/`, `swaync/`, `kitty/`, `foot/`, `fuzzel/`
-- `wofi/`, `fuzzel/`, `foot/`, `kitty/` - Configs de apps (uso geral)
-- `fish/`, `nvim/`, `neofetch/` - Shell e ferramentas
-- `swappy/` - Ferramenta de screenshot/edição
+
+Configs gerais (independentes do WM):
+
+- `fish/` - Shell
+- `nvim/` - Editor
+- `neofetch/` - Fetch
 - `vesktop/themes/` - Temas do Vesktop (somente temas)
 - `wallpapers/` - Papéis de parede
 
-> Nota: perfis/variações são mantidos separados para não misturar personalizações.
+> Perfis separados para manter várias personalizações sem misturar.
