@@ -1,14 +1,14 @@
 /* colors defined at top for easy configuring */
-@define-color background #2C2A24;
-@define-color second-background #3A372F;
-@define-color text #DDD5C4;
-@define-color borders #A0907A;
-@define-color focused #D08B57;
-@define-color focused2 #BFAA80;
-@define-color color1 #7699A3;
-@define-color color2 #8D7AAE;
-@define-color color3 #78997A;
-@define-color urgent #B05A5A;
+@define-color background #000000;
+@define-color second-background #111111;
+@define-color text #ffffff;
+@define-color borders #ffffff;
+@define-color focused #ffffff;
+@define-color focused2 #ffffff;
+@define-color color1 #ffffff;
+@define-color color2 #ffffff;
+@define-color color3 #ffffff;
+@define-color urgent #ff5555;
 
 
 /* font declared */
@@ -44,21 +44,21 @@ window#waybar.empty #window {
   margin: 10px 0 0 10px;
   padding: 0 0 0 7px;
   background-color: @background;
-  border: 2px solid @focused;
+  border: 2px solid @borders;
 }
 
 .modules-center {
   margin: 10px 0 0 0;
   padding: 0 10px 0 10px;
   background-color: @background;
-  border: 2px solid @focused;
+  border: 2px solid @borders;
 }
 
 .modules-right {
   margin: 10px 10px 0 0;
   padding: 0 10px 0 10px;
   background-color: @background;
-  border: 2px solid @focused;
+  border: 2px solid @borders;
 }
 
 
